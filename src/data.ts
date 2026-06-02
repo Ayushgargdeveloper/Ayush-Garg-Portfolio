@@ -31,6 +31,9 @@ export interface Skill {
   category: 'Language' | 'Frontend' | 'Backend' | 'Database' | 'Tool' | 'Concept';
 }
 
+import chaiWalePreview from "./assets/images/chai_wale_preview_1779004018671.png";
+import wellmindJunctionPreview from "./assets/images/wellmind_junction_preview.png";
+
 export const PORTFOLIO_DATA = {
   name: "Ayush Garg",
   title: "Software Developer",
@@ -115,7 +118,7 @@ export const PORTFOLIO_DATA = {
       year: "2024",
       tech: ["Supabase", "React", "Node.js"],
       link: "https://www.wellmindjunction.com/",
-      image: "/src/assets/images/wellmind_junction_preview.png",
+      image: wellmindJunctionPreview,
       impact: "Secure profile and score storage",
       status: "Live Platform",
       scope: "Youth wellness, assessments, user data"
@@ -140,7 +143,7 @@ export const PORTFOLIO_DATA = {
       year: "2022",
       tech: ["HTML", "CSS", "JavaScript"],
       link: "https://chai-wale-1uqq76u0c-ayushgargdevelopers-projects.vercel.app/",
-      image: "/src/assets/images/chai_wale_preview_1779004018671.png",
+      image: chaiWalePreview,
       impact: "Ordering and table booking UX",
       status: "Deployed Site",
       scope: "Menu, booking, payment portal"
